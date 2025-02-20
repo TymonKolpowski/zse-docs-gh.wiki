@@ -5,4 +5,4 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez ?społeczn
 #### Użycie
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
 #### Wynik
-(zdjecie)
+![image](https://github.com/user-attachments/assets/f3336ea1-2218-4984-bfaa-2c7792e12636)
