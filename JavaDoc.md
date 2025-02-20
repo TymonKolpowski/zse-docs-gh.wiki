@@ -7,4 +7,4 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 `java doc MojaKlasa.java`  
 `javadoc *.java`  
 #### Wynik
-(zdjecie)
+![image](https://github.com/user-attachments/assets/3b8d3253-14db-464c-903e-d3395f1a67bb)
